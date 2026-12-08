@@ -1,6 +1,6 @@
 package warrensmoke
 
-// BatchesNeeded returns how many batches of up to ten events are needed for eventCount.
+// BatchesNeeded reports how many batches of up to ten events are needed for eventCount.
 func BatchesNeeded(eventCount int) int {
 	return eventCount / 10
 }
